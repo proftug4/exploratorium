@@ -10,4 +10,4 @@ As ilustrações originais foram geradas com assistência de IA para o portal. S
 
 ## Publicação
 
-Publicar a raiz no GitHub Pages. Verificar os dois idiomas após recarregar, os cartões, a tecla Escape nos diálogos, as ligações e a apresentação em ecrãs estreitos e largos.
+O GitHub Pages serve a raiz de gh-pages. Após validar e confirmar as alterações em main, executar `git push origin main main:gh-pages`. Verificar os dois idiomas após recarregar, os cartões, a tecla Escape nos diálogos, as ligações e a apresentação em ecrãs estreitos e largos.
